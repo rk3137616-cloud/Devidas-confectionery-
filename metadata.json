@@ -1,0 +1,6 @@
+{
+  "name": "Devidas Confectionery & Bakers — AI Assistant Demo",
+  "description": "Interactive WhatsApp AI assistant simulation and live owner dashboard for Devidas Confectionery & Bakers across cake orders, festival bulk sweets, urgent handoffs, follow-ups, and order status queries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
